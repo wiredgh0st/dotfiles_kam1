@@ -1,0 +1,37 @@
+# Background
+color=171717
+
+# Indicator
+indicator
+indicator-radius=100
+indicator-thickness=4
+
+# Colors
+inside-color=292929cc
+inside-clear-color=383838cc
+inside-ver-color=292929cc
+inside-wrong-color=616161cc
+
+ring-color=616161
+ring-clear-color=aaaaaa
+ring-ver-color=eeeeee
+ring-wrong-color=aaaaaa
+
+key-hl-color=ffffff
+bs-hl-color=aaaaaa
+
+# Text
+text-color=eeeeee
+text-clear-color=eeeeee
+text-ver-color=eeeeee
+text-wrong-color=eeeeee
+text-caps-lock-color=aaaaaa
+
+# Layout
+font=JetBrainsMono Nerd Font
+font-size=14
+indicator-caps-lock
+clock
+timestr=%H:%M
+datestr=%A, %d %B
+show-failed-attempts
